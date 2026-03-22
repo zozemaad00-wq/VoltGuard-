@@ -1,0 +1,5 @@
+{
+  "name": "VoltGuard - Battery & Power Bank Monitor",
+  "description": "Monitor your device's battery health, charging speed, and power source safety with real-time diagnostics.",
+  "requestFramePermissions": []
+}
